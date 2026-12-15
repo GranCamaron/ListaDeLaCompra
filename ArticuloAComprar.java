@@ -1,3 +1,5 @@
+package Compra;
+
 /**
  * Representa un articulo que se puede incluir en una lista de la compra.
  */
